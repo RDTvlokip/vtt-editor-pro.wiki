@@ -328,13 +328,13 @@ VTT Editor Pro works best in:
 
 ## 📚 Additional Resources
 
-- [Home](./home.md) - Documentation home
-- [Features](./features.md) - Complete feature list
-- [How It Works](./howitswork.md) - Technical architecture
-- [Keyboard Shortcuts](./shortcuts.md) - All shortcuts
-- [Batch Editing Guide](./batch-editing.md) - Batch editing details
-- [Snap-to-Grid Guide](./snap-to-grid.md) - Snap-to-grid details
+- [Home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) - Documentation home
+- [Features](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features) - Complete feature list
+- [How It Works](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-How-It-Works) - Technical architecture
+- [Keyboard Shortcuts](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts) - All shortcuts
+- [Batch Editing Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Batch-Text-Editing) - Batch editing details
+- [Snap-to-Grid Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Snap%E2%80%90to%E2%80%90Grid) - Snap-to-grid details
 
 ---
 
-[← Back to home](./home.md) | [Keyboard shortcuts →](./shortcuts.md)
+[← Back to home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) | [Keyboard shortcuts →](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts)

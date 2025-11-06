@@ -437,11 +437,11 @@ For music:
 
 ## 📚 See Also
 
-- [Features](./features.md) - All features overview
-- [Usage Guide](./usage.md) - General usage
-- [Batch Editing](./batch-editing.md) - Mass text editing
-- [Home](./home.md) - Documentation home
+- [Features](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features) - All features overview
+- [Usage Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide) - General usage
+- [Batch Editing](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Batch-Text-Editing) - Mass text editing
+- [Home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) - Documentation home
 
 ---
 
-[← Back to home](./home.md) | [Features →](./features.md)
+[← Back to home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) | [Features →](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features)

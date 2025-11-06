@@ -220,7 +220,7 @@ VTT Editor Pro automatically saves your work:
 ### Productivity Tips
 
 1. **Use keyboard shortcuts** - Much faster than clicking
-   - [See full shortcuts list](./shortcuts.md)
+   - [See full shortcuts list](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts)
 
 2. **Mark while playing** - Use `Ctrl+S` and `Ctrl+E` to mark timestamps on-the-fly
 

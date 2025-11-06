@@ -12,16 +12,16 @@ Technical documentation on the architecture and internal workings of VTT Editor 
 ┌─────────────────────────────────────┐
 │         HTML/CSS Interface          │
 │  (Single Page Application)          │
-└──────────────┬──────────────────────┘
-               │
-┌──────────────▼──────────────────────┐
+└─────────────────┬───────────────────┘
+                  │
+┌─────────────────▼───────────────────┐
 │      Vanilla JavaScript Core        │
 │  - Cue management                   │
 │  - Audio synchronization            │
 │  - Event handlers                   │
-└──────────────┬──────────────────────┘
-               │
-┌──────────────▼──────────────────────┐
+└─────────────────┬───────────────────┘
+                  │
+┌─────────────────▼───────────────────┐
 │       Wavesurfer.js v7              │
 │  - Waveform rendering               │
 │  - Audio playback                   │
@@ -596,4 +596,4 @@ function showToast(message, type = 'info') {
 
 ---
 
-[← Back to home](./home.md) | [Usage guide →](./usage.md)
+[← Back to home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) | [Usage guide →](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide)

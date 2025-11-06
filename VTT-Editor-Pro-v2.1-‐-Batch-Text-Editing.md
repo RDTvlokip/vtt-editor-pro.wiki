@@ -563,11 +563,11 @@ Common symbols for music:
 
 ## 📚 See Also
 
-- [Features](./features.md) - All features overview
-- [Usage Guide](./usage.md) - General usage
-- [Keyboard Shortcuts](./shortcuts.md) - Speed up workflow
-- [Home](./home.md) - Documentation home
+- [Features](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features) - All features overview
+- [Usage Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide) - General usage
+- [Keyboard Shortcuts](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts) - Speed up workflow
+- [Home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) - Documentation home
 
 ---
 
-[← Back to home](./home.md) | [Snap-to-grid →](./snap-to-grid.md)
+[← Back to home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) | [Snap-to-grid →](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Snap%E2%80%90to%E2%80%90Grid)

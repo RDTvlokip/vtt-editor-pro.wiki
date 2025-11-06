@@ -36,22 +36,22 @@ Version 2.1 introduces **3 major features**:
 
 ## 📚 Documentation Navigation
 
-### [📋 Features](./features.md)
+### [📋 Features](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features)
 Complete list of all features with detailed descriptions
 
-### [⚙️ How It Works](./howitswork.md)
+### [⚙️ How It Works](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-How-It-Works)
 Technical architecture and internal workings of the editor
 
-### [📖 Usage Guide](./usage.md)
+### [📖 Usage Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide)
 Complete step-by-step user guide
 
-### [⌨️ Keyboard Shortcuts](./shortcuts.md)
+### [⌨️ Keyboard Shortcuts](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts)
 All keyboard shortcuts for maximum productivity
 
-### [🔄 Batch Editing](./batch-editing.md)
+### [🔄 Batch Editing](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Batch-Text-Editing)
 Complete guide to mass text editing
 
-### [📏 Snap-to-Grid](./snap-to-grid.md)
+### [📏 Snap-to-Grid](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Snap%E2%80%90to%E2%80%90Grid)
 How to use automatic grid alignment
 
 ---
@@ -111,15 +111,16 @@ Second subtitle line
 ## 🤝 Support
 
 For questions, bugs, or suggestions:
-- Consult the [complete documentation](./usage.md)
-- Check [keyboard shortcuts](./shortcuts.md)
-- Read the [How It Works](./howitswork.md) guide
+- Consult the [complete documentation](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide)
+- Check [keyboard shortcuts](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts)
+- Read the [How It Works](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-How-It-Works) guide
 
 ---
 
 ## 📄 License
 
 VTT Editor Pro v2.1 - All rights reserved
+This project is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)** - see the [LICENSE.md](LICENSE.md) file for details.
 
 ---
 

@@ -295,4 +295,4 @@ The interface displays:
 
 ---
 
-[← Back to home](./home.md) | [Usage guide →](./usage.md)
+[← Back to home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) | [Usage guide →](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide)

@@ -308,11 +308,11 @@ Print or bookmark this for quick access:
 
 ## 📚 See Also
 
-- [Usage Guide](./usage.md) - Learn the interface
-- [Features](./features.md) - All features explained
-- [Batch Editing](./batch-editing.md) - Mass text operations
-- [Home](./home.md) - Documentation home
+- [Usage Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide) - Learn the interface
+- [Features](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features) - All features explained
+- [Batch Editing](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Batch-Text-Editing) - Mass text operations
+- [Home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) - Documentation home
 
 ---
 
-[← Back to home](./home.md) | [Batch editing →](./batch-editing.md)
+[← Back to home](https://github.com/RDTvlokip/vtt-editor-pro/wiki) | [Batch editing →](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Batch-Text-Editing)

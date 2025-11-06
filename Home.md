@@ -120,7 +120,7 @@ For questions, bugs, or suggestions:
 ## 📄 License
 
 VTT Editor Pro v2.1 - All rights reserved
-This project is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)** - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)** - see the [LICENSE.md](https://github.com/RDTvlokip/vtt-editor-pro?tab=License-1-ov-file) file for details.
 
 ---
 

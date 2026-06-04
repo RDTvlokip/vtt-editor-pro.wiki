@@ -1,10 +1,12 @@
-# 🎵 VTT Editor Pro v2.1 - Documentation
+# 🎵 VTT Editor Pro v3.1 - Documentation
 
-Welcome to the official documentation for **VTT Editor Pro v2.1**!
+Welcome to the official documentation for **VTT Editor Pro v3.1**!
+
+🚀 **[Try it online → vtt-editor-pro-v3.1.html](https://rdtvlokip.github.io/vtt-editor-pro/vtt-editor-pro-v3.1.html)**
 
 ## 📖 What is VTT Editor Pro?
 
-VTT Editor Pro is a professional **WebVTT subtitle editor**, entirely web-based, designed to create and edit subtitle files synchronized with audio.
+VTT Editor Pro is a professional **WebVTT subtitle editor**, entirely web-based, designed to create and edit subtitle files synchronized with audio — with no installation, no signup and no cloud dependency. Just one HTML file.
 
 ### 🎯 Purpose
 
@@ -12,72 +14,59 @@ Create, edit, and synchronize subtitles (cues) with precision on an audio wavefo
 
 ---
 
-## ✨ Version 2.1 - What's New
+## ✨ What's New in v3.1
 
-Version 2.1 introduces **3 major features**:
+- 📋 **Copy / Paste cues** (`Ctrl+C` / `Ctrl+V`) — paste at the playhead, keeping text, color and duration
+- ⏱️ **Go to Time** — jump to a precise timestamp (`G` to focus the field)
+- ⌨️ **Customizable keyboard shortcuts** — rebind any action, reset to defaults, persisted
+- 🗂️ **Batch export — All Tracks (.zip)** — one `.vtt` per track in a single ZIP (built-in, dependency-free writer)
+- 🔍 **Ctrl + Scroll zoom** on the waveform
+- ⏸️ **Auto-pause on edit**
 
-### 1️⃣ **Enhanced Resize Tooltips**
-- Real-time timestamp display while resizing cues
-- Visual tooltip with precise VTT-formatted timestamp
-- Automatic positioning near cursor
-
-### 2️⃣ **Snap-to-Grid**
-- Automatic alignment of cues to a time grid
-- Configurable intervals (100ms, 250ms, 500ms, 1s)
-- Perfect for precise and consistent timing
-
-### 3️⃣ **Batch Text Editing**
-- Mass text editing across multiple cues
-- Find & Replace with regex support
-- Text transformations (UPPERCASE, lowercase, Capitalize, Sentence case)
-- Add prefixes/suffixes to cue ranges
+👉 Full details: **[New Features in v3.x](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v3.1-%E2%80%90-New-Features)** — and the [CHANGELOG](https://github.com/RDTvlokip/vtt-editor-pro/blob/main/CHANGELOG.md).
 
 ---
 
 ## 📚 Documentation Navigation
 
-### [📋 Features](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features)
-Complete list of all features with detailed descriptions
+### 🆕 v3.x
+- [✨ New Features in v3.x](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v3.1-%E2%80%90-New-Features) — Copy/Paste, Go to Time, Custom Shortcuts, Batch ZIP, Themes, Split/Merge/Shift, Stats, Minimap…
+- [⌨️ Keyboard Shortcuts (v3.1)](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v3.1-%E2%80%90-Keyboard-Shortcuts) — Current shortcuts + how to customize them
 
-### [⚙️ How It Works](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-How-It-Works)
-Technical architecture and internal workings of the editor
-
-### [📖 Usage Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide)
-Complete step-by-step user guide
-
-### [⌨️ Keyboard Shortcuts](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts)
-All keyboard shortcuts for maximum productivity
-
-### [🔄 Batch Editing](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Batch-Text-Editing)
-Complete guide to mass text editing
-
-### [📏 Snap-to-Grid](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Snap%E2%80%90to%E2%80%90Grid)
-How to use automatic grid alignment
+### 📘 Core Guides (still current)
+- [📋 Features](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Features)
+- [⚙️ How It Works](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-How-It-Works)
+- [📖 Usage Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide)
+- [🔄 Batch Editing](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Batch-Text-Editing)
+- [📏 Snap-to-Grid](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Snap%E2%80%90to%E2%80%90Grid)
 
 ---
 
 ## 🚀 Quick Start
 
-1. **Load audio**: Click "📁 Import MP3" and select your file
-2. **Create cues**: Click "➕ Add Region" or press `Enter`
-3. **Synchronize**: Move and resize regions on the waveform
-4. **Edit text**: Double-click a cue to edit
-5. **Export**: Click "💾 Export VTT" to download your file
+1. **Load audio**: Click `📂 Import MP3` and select your file
+2. **Create cues**: Click `➕ Add Region` or drag on the timeline
+3. **Synchronize**: Move and resize regions on the waveform (`Ctrl+Scroll` to zoom)
+4. **Edit text**: Double-click a cue to edit (playback auto-pauses)
+5. **Export**: Click `💾 Export` and choose a format (VTT, SRT, ASS, SBV, DFXP, JSON — or all tracks as `.zip`)
 
 ---
 
 ## 🎨 Key Features
 
-- ✅ **Modern interface** with professional dark design
-- ✅ **Interactive waveform** powered by Wavesurfer.js v7
+- ✅ **Modern interface** with 5 color themes (Dark, Light, Blue, Purple, Orange)
+- ✅ **Interactive waveform** powered by Wavesurfer.js v7 (`Ctrl+Scroll` to zoom)
+- ✅ **Multi-track** subtitle support with one-click batch ZIP export
 - ✅ **Colored regions** for each cue
-- ✅ **Real-time editing** with audio synchronization
-- ✅ **Unlimited Undo/Redo**
-- ✅ **Import/Export VTT** with color preservation
-- ✅ **Lyrics display** karaoke-style
-- ✅ **Automatic overlap detection**
-- ✅ **Complete keyboard shortcuts**
-- ✅ **Informative tooltips** on all elements
+- ✅ **Copy / Paste cues** and **Go to Time**
+- ✅ **Customizable keyboard shortcuts**
+- ✅ **Advanced editing**: Split, Merge, Shift all timings
+- ✅ **Real-time search**, **Statistics** & **Validation**
+- ✅ **Editable markers** and **Minimap** overview
+- ✅ **Undo/Redo** (20-step history)
+- ✅ **Import/Export** VTT, SRT, ASS, SBV, DFXP, JSON
+- ✅ **Auto-save** every 5 seconds (localStorage)
+- ✅ **Offline-first** — zero dependencies except the WaveSurfer.js CDN
 
 ---
 
@@ -85,7 +74,7 @@ How to use automatic grid alignment
 
 - **Wavesurfer.js v7** - Waveform visualization and manipulation
 - **Regions Plugin** - Interactive region management
-- **Vanilla JavaScript** - No framework dependencies
+- **Vanilla JavaScript** - No framework dependencies (single ~7200-line HTML file)
 - **CSS3** - Modern and responsive design
 - **HTML5** - Semantic structure
 
@@ -111,19 +100,19 @@ Second subtitle line
 ## 🤝 Support
 
 For questions, bugs, or suggestions:
-- Consult the [complete documentation](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide)
-- Check [keyboard shortcuts](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Keyboard-Shortcuts)
-- Read the [How It Works](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-How-It-Works) guide
+- Read the [New Features in v3.x](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v3.1-%E2%80%90-New-Features)
+- Check the [Keyboard Shortcuts (v3.1)](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v3.1-%E2%80%90-Keyboard-Shortcuts)
+- Browse the [Usage Guide](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-Usage-Guide) and [How It Works](https://github.com/RDTvlokip/vtt-editor-pro/wiki/VTT-Editor-Pro-v2.1-%E2%80%90-How-It-Works)
+- [Open an issue](https://github.com/RDTvlokip/vtt-editor-pro/issues)
 
 ---
 
 ## 📄 License
 
-VTT Editor Pro v2.1 - All rights reserved   
 This project is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)** - see the [LICENSE.md](https://github.com/RDTvlokip/vtt-editor-pro?tab=License-1-ov-file) file for details.
 
 ---
 
-**Version:** 2.1
-**Last Updated:** 2025
+**Version:** 3.1
+**Last Updated:** 2026
 **Compatibility:** Modern browsers (Chrome, Firefox, Edge, Safari)
